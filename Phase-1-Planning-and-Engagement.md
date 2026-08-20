@@ -1,5 +1,3 @@
-# Phase 1 · Planning & Engagement (Continuous Planning)
-
 > **Prev:** [[Introduction|Introduction]] · **Next:** [[Phase 2 · Reconnaissance & Asset Discovery|Phase-2-Reconnaissance-and-Asset-Discovery]]
 
 ## Objective
