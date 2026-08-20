@@ -1,5 +1,3 @@
-# Introduction
-
 > **On this page:** the problem with point-in-time testing, what CPTM is, and the frameworks it builds on.
 > **Next:** [[Phase 1 · Planning & Engagement|Phase-1-Planning-and-Engagement]]
 
