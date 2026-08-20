@@ -1,5 +1,3 @@
-# Continuous Penetration Testing Methodology (CPTM)
-
 **A comprehensive, iterative approach to security testing that operates year-round to protect against evolving cyber threats.**
 
 Unlike traditional one-off annual penetration tests, which provide a "snapshot" of security at a single point in time, CPTM enables real-time visibility into vulnerabilities and continuous risk reduction. It combines automated, always-on coverage with expert human-led testing, and maps to industry standards (NIST SP 800-115, MITRE ATT&CK, PTES, and Gartner CTEM) while extending beyond them through continuous coverage and integration.
@@ -11,7 +9,7 @@ Unlike traditional one-off annual penetration tests, which provide a "snapshot" 
 If you're new, read the pages in order:
 
 1. [[Introduction|Introduction]]: why continuous testing, and the "window of exploitability" problem
-2. The seven phases (below)
+2. **The seven phases:** the CPTM testing lifecycle, listed in the next section below
 3. [[Framework Mapping|Framework-Mapping]]: how CPTM aligns with and exceeds NIST, ATT&CK, PTES, and CTEM
 4. [[Benefits vs. Annual Testing|Benefits-vs-Annual-Testing]]: the case for CPTM
 
