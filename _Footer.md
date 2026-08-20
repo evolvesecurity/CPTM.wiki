@@ -1,0 +1,1 @@
+**CPTM:** Continuous Penetration Testing Methodology · Authored by Paul Petefish · See [[Sources & Contributors|Sources-and-Contributors]]
